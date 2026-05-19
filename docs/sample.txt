@@ -1,0 +1,34 @@
+# Panduan DevOps dan AI Engineering
+
+## Apa itu DevOps?
+DevOps adalah kombinasi dari Development dan Operations. Tujuannya adalah mempercepat siklus pengembangan software dengan otomasi, kolaborasi, dan monitoring berkelanjutan.
+
+## Tools DevOps yang Wajib Dikuasai
+- Docker: containerisasi aplikasi
+- Kubernetes: orkestrasi container di production
+- Git: version control untuk semua kode
+- CI/CD: otomasi testing dan deployment
+- Prometheus dan Grafana: monitoring dan alerting
+
+## Apa itu MLOps?
+MLOps adalah DevOps untuk Machine Learning. Mencakup cara deploy model ML ke production, monitoring performa model, dan otomasi pipeline training.
+
+## RAG (Retrieval-Augmented Generation)
+RAG adalah teknik yang menggabungkan pencarian dokumen dengan generasi teks AI. Cara kerjanya:
+1. Dokumen dipecah menjadi chunks kecil
+2. Setiap chunk diubah menjadi vector embedding
+3. Saat ada pertanyaan, sistem mencari chunk yang paling relevan
+4. Claude menjawab berdasarkan chunk yang ditemukan
+
+## Kubernetes di Production
+Kubernetes mengelola container di banyak server sekaligus. Komponen utamanya:
+- Pod: unit terkecil, berisi satu atau lebih container
+- Deployment: mengatur berapa replika pod yang berjalan
+- Service: expose pod ke jaringan
+- Secret: menyimpan data sensitif seperti API key
+
+## Karier di DevOps dan AI
+Kombinasi DevOps dan AI Engineering sangat dicari di 2025-2026. Posisi yang bisa diincar:
+- MLOps Engineer: gaji rata-rata 15-25 juta per bulan
+- AI Infrastructure Engineer: gaji rata-rata 20-35 juta per bulan
+- Platform Engineer: gaji rata-rata 15-30 juta per bulan
